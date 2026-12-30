@@ -6,13 +6,13 @@
     <description>Recent content in Posts on Guhan Iyer</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 19 Mar 2025 18:01:59 -0400</lastBuildDate>
+    <lastBuildDate>Sat, 27 Jul 2024 00:00:00 +0000</lastBuildDate>
     <atom:link href="//localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Another introduction</title>
-      <link>//localhost:1313/posts/first-post/</link>
+      <title>On Introductions</title>
+      <link>//localhost:1313/posts/intro/</link>
       <pubDate>Sun, 31 Mar 2024 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/posts/first-post/</guid>
+      <guid>//localhost:1313/posts/intro/</guid>
       <description>If you thought the front page were interesting.</description>
     </item>
     <item>
@@ -21,13 +21,6 @@
       <pubDate>Sat, 27 Jul 2024 00:00:00 +0000</pubDate>
       <guid>//localhost:1313/posts/album-list/</guid>
       <description>All of the albums I listened to, or plan to listen to, ranked on my own scale.</description>
-    </item>
-    <item>
-      <title>MUSIC: a review</title>
-      <link>//localhost:1313/posts/music-review/</link>
-      <pubDate>Wed, 19 Mar 2025 18:01:59 -0400</pubDate>
-      <guid>//localhost:1313/posts/music-review/</guid>
-      <description>A review of the third album from Playboi Carti.</description>
     </item>
     <item>
       <title>Two songs</title>

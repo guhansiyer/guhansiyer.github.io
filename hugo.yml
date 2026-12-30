@@ -6,30 +6,23 @@ theme: PaperMod
 params:
   homeInfoParams:
     Content: >
-     - Hello. I'm a third year computer engineering student at the University of Waterloo. I'm primarily interested in systems programming and operating systems.
+     - I'm a 21 year old computer engineering student at the University of Waterloo, interested in systems programming and all of the ways that software interacts with hardware.
 
      -
 
-     - Outside of engineering, I love history, trivia and music. I've always had a deep passion for the humanities and art, and I do my best to enrich it. 
+     - In my free time, I listen to a lot of music (as of late: tsubi club and Nujabes), try to not be too washed at rock climbing, and edit Wikipedia articles about baseball statistics.
 
      -
 
-     - Check out the links below if you want to reach me, my resume above if you'd like to know more about my professional background, or the posts if you're interested in my ramblings.
+     - Check out the links below if you want to contact me or learn more about my professional experience. Check out the posts below them if you're interested in my ramblings.
 
   socialIcons:
+    - name: Email
+      url : "mailto:4guhaniyer@gmail.com"
     - name: Github
       url : "https://github.com/guhansiyer"
     - name: LinkedIn
       url : "https://www.linkedin.com/in/guhansiyer/"
-    - name: Email
-      url : "mailto:4guhaniyer@gmail.com"
-    - name: Webring
-      url : "https://ece.engineering/"
-
-menu:
-  main:
-    - identifier: Resume
-      name: Resume
-      url: "https://github.com/guhansiyer/resume/blob/main/GI_Resume.pdf"
-      pre: <i class='fa-brands fa-github'></i>
-     
+    - name: cv
+      title: Resume
+      url: "https://github.com/guhansiyer/resume/blob/main/resume.pdf"

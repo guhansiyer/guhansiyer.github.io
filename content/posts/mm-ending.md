@@ -2,16 +2,16 @@
 title = 'Two songs'
 date = 2024-07-22
 draft = false
-summary = 'How do we best conclude *Mr. Morale?*'
+summary = '*Mr. Morale*, and how to end an album'
 +++
 
 I can tell you the exact moment I fell in love with music.
 
-It was April 2019. In my english class, we had a project to make a music video for a song of our choice (mine wasn't very notable). One of my classmates picked *Heartless* by Kanye West. When I heard that autotuned chorus and deep 808s for the first time, I knew that there was something that I'd been missing out on.
+It was April 2019, in my eighth grade english class. We had a project to make a music video for a song of our choice. Mine wasn't that notable, but one of my classmates picked *Heartless* by Kanye West. When I heard that autotuned chorus and deep 808s for the first time, I knew that there was something that I'd been missing out on.
 
 ![tlop](/images/mm-ending/tlop-art.jpeg)
 
-Kanye was the first artist I gravitated to after that. I fell in love with *Kids See Ghosts* and *808s*. Despite his recent spiral off the face of the earth, Kanye and his music will always hold a special place in my heart.
+Kanye was the first artist I gravitated to after that. I fell in love with *Kids See Ghosts* and *808s and Heartbreak*. Despite his recent spiral off the face of the earth, Kanye and his music will always hold a special place in my heart.
 
 Unbeknownst to me until years later, Kanye was in the midst of a complicated rollout at the time for his album *Yandhi*. Although it would never see the light of day, transforming into *Jesus Is King*, I feel regretful that I was never into music enough to experience these moments; to be able to see the rollout of my favourite albums and watch the creative process unfold in real time.
 
@@ -19,17 +19,17 @@ Then on May 13, 2022, Kendrick Lamar released *Mr Morale. & The Big Steppers*.
 
 {{< spotify type="album" id="79ONNoS4M9tfIA1mYLBYVX" width="100%" height="375" >}}
 
-Everything about this album is special. The announcement on his website, the feature run on his cousin's album, announcing the album in reply to a tweet saying he'd retired-there's endless sources. But above them all, the music itself reigns above it all.
+Everything about this album is special. The announcement on his website, the feature run on his cousins album, announcing the album in reply to a tweet saying he'd retired; there's endless sources. But above them all, the music itself reigns.
 
-For a second, let me go back to my grade 8 english class. I've said that I didn't always like writing or a traditional english curriculum, but I did always appreciate parts of the classes. I always liked the classic narrative conflicts that you learn about in introductory English; man vs. self, man vs. man, man vs. nature, etc. They are simple, but so effective in telling a story and communicating a message. Of course, this depends heavily on execution.
+For a second, let me go back to my english class. I've said that I didn't always like writing or a traditional english curriculum. But I did appreciate parts of the classes, like the classic narrative conflicts; man vs. self, man vs. man, man vs. nature, to name a few. They are simple, but so effective in telling a story and communicating a message. Of course, this depends heavily on execution.
 
 I like to envision Kendrick Lamar's albums as embodying these classic conflicts:
 
 * *good kid, m.A.A.d city* is man vs. world; Kendrick navigating life in the gang-dominated, violence-stricken world of Compton.
 * *To Pimp A Butterfly* is man vs. society; Kendrick faces constructs beyond tangibility-systemic racism, the pressures of leadership, etc.
-* *DAMN.* is man vs. world; Kendrick adapts to a new societal position and seeks to reconcile with his humanity. Although I find it incredibly difficult to pin *DAMN.* to a single conflict-this might need its own analysis.
+* *DAMN.* is man vs. world; Kendrick adapts to a new societal position and seeks to reconcile with his humanity (although I find it incredibly difficult to pin *DAMN.* to a single conflict).
 
-Kendrick is, arguably, the benchmark of our generation-a transcendentalist. His work has already proven its timeless status in his relatively short studio career. This rapid accession explains why title after title is casted on him; "the saviour of hip-hop", "the greatest rapper of all time".
+Kendrick is, arguably, the benchmark of our generation---a transcendentalist. His work has already proven its timeless status in his relatively short studio career. This rapid accession explains why title after title is casted on him; "the saviour of hip-hop", "the greatest rapper of all time".
 
 This brings us to Kendrick's newest studio album.
 

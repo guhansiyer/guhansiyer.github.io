@@ -4,6 +4,7 @@ date = 2024-07-27
 draft = false
 summary = 'All of the albums I listened to, or plan to listen to, ranked on my own scale.'
 weight = 2
+hideMeta = true
 +++
 
 This post has all of the albums I've listened to, or plan to listen to. I rate things on a 10-point scale, which I describde throughout the list. I also list off my top 3 tracks on these albums, and any notable themes/ideas I pick up from my listens. At the end is a list of all the albums I plan to listen to, which you can find [here](#unlistened).
